@@ -6,6 +6,15 @@
   "description": "Daily high-signal microlearning cards across Personal Mastery, Family, and Spiritual Depth.",
   "items": [
     {
+      "id": "181",
+      "url": "https://kuancheen.github.io/publish-microlearning/cards/181.html",
+      "title": "The Long Shadow of Your Systems",
+      "content_text": "Seth Godin argues that small, daily tasks do not follow the same rules as infrastructure. When you build a road, it stays there forever. Unlike a quick project, infrastructure involves many people, often stretches budgets, and creates power dynamics that persist for decades. It is easy to underinvest in these systems, but hard to overinvest, because the maintenance costs eventually exceed the initial build.\n\nThe core principle is that great infrastructure rarely pays off immediately. It often takes five to twenty years to see the full return. This means you must design for people who aren't using the system yet. Most users will be unwilling participants rather than eager volunteers, and every shortcut taken today will be paid for, many times over, by people who were not in the room when the decision was made. This applies to how you structure your team, your family routines, or your personal habits. The systems you build now will shape the lives of those who come after you.\n\n**Try it today:** Identify one recurring process in your work or home that feels like a 'shortcut.' Spend five minutes writing down who will have to deal with the consequences of that shortcut in the next five years. This simple audit reveals the hidden cost of low-effort systems.\n\n*Who is the person who will inherit the system you are building today?*",
+      "summary": "Infrastructure decisions echo far beyond the room where they were made, demanding patience and foresight.",
+      "image": "banners/banner_card_181.png",
+      "date_published": "2026-12-06T01:00:03.762313Z"
+    },
+    {
       "id": "180",
       "url": "https://kuancheen.github.io/publish-microlearning/cards/180.html",
       "title": "Joy Is Not the Absence of Trouble",
