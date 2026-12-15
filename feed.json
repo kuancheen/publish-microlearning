@@ -6,6 +6,15 @@
   "description": "Daily high-signal microlearning cards across Personal Mastery, Family, and Spiritual Depth.",
   "items": [
     {
+      "id": "200",
+      "url": "https://kuancheen.github.io/publish-microlearning/cards/200.html",
+      "title": "The Tool Is Not the Therapist",
+      "content_text": "John Gottman argues that the ethical risks of AI in therapy are real but often overblown because we treat the technology as a force of nature rather than a tool. Recent industry data shows that over half of marriage and family therapists already use AI for administrative tasks, yet a significant portion of counselors fear it will erode trust and mental health. The core principle is that the tool\u2019s harm or help depends entirely on the hand that holds it. Just as you would never discuss a client in a crowded elevator but would consult a colleague in a closed office, you must distinguish between consumer apps that may train on your data and enterprise tools bound by strict confidentiality agreements. The bigger risk is not the chatbot, but the companies that seduce therapists into sharing in-session data for money or default to using it without explicit permission. In practice, this means you must ruthlessly de-identify information, assume your data can be hacked, and never use AI as the sole tool for diagnosis. AI can mimic empathy and suggest first-order changes, but it cannot feel the emotional vibe of a room or hold the compassionate stance required for deep relational work. Your clinical judgment, built on complex verbal and non-verbal data, remains the final authority. Used with discernment, these tools can clear the administrative backlog, giving you back time for the human work only you can do.\n\n**Try it today:** Spend five minutes reading the data policy of the AI app you use most. Identify one setting that controls whether your inputs are used to train models, and ensure it is turned off.\n\n*What is one administrative task you could hand off to a tool to reclaim time for your family?* ",
+      "summary": "Ethical AI use in clinical practice depends on your competence, not the technology itself.",
+      "image": "banners/banner_card_200.png",
+      "date_published": "2026-12-12T01:01:19.525937Z"
+    },
+    {
       "id": "199",
       "url": "https://kuancheen.github.io/publish-microlearning/cards/199.html",
       "title": "The Quiet Cost of Confusing Wants with Needs",
