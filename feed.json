@@ -6,6 +6,15 @@
   "description": "Daily high-signal microlearning cards across Personal Mastery, Family, and Spiritual Depth.",
   "items": [
     {
+      "id": "214",
+      "url": "https://kuancheen.github.io/publish-microlearning/cards/214.html",
+      "title": "The New Interface Is a Person",
+      "content_text": "Seth Godin recently spent time talking with Emma, an AI agent from Nuance Labs, and found the experience distinct from the text-based chatbots we have grown accustomed to. While Emma may not match the raw intelligence of other models or the visual flair of image generators, her value lies in being a voice, a face, and a personality that bridges the gap between a computer and a person. Godin describes this shift as a significant leap, comparable to the introduction of the Mac, because it changes how we relate to the machine.\n\nWe have been so exposed to text spam that it is easy to depersonalize a bot, but a voice and a face make that harder. The interaction becomes more human than we might initially plan, not because the machine is pretending, but because it invites us to respond with the same grace and patience it displays. This is a practical shift for how we work and communicate: the tool is no longer just a utility we command, but a presence we engage with. It challenges us to bring our own humanity to the screen, rather than treating the other side as a cold database.\n\n**Try it today:** Next time you use a voice-based assistant or AI tool, pause for three seconds before you speak. Take a breath and choose one word of kindness or patience to include in your prompt, treating the interaction as a brief human exchange rather than a transaction.\n\n*How does the tone of your digital tools shape the tone of your own day?*",
+      "summary": "Technology is shifting from cold text streams to warm, human-like interactions that demand our own grace in return.",
+      "image": "banners/banner_card_214.png",
+      "date_published": "2026-12-17T01:00:06.880044Z"
+    },
+    {
       "id": "213",
       "url": "https://kuancheen.github.io/publish-microlearning/cards/213.html",
       "title": "The Hidden Cost of Leading Well",
