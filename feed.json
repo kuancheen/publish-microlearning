@@ -6,6 +6,15 @@
   "description": "Daily high-signal microlearning cards across Personal Mastery, Family, and Spiritual Depth.",
   "items": [
     {
+      "id": "247",
+      "url": "https://kuancheen.github.io/publish-microlearning/cards/247.html",
+      "title": "The Friction That Makes You Alive",
+      "content_text": "Cal Newport shares the story of a listener named Steve who struggled to engage with Shakespeare, feeling bored and discouraged by the dense language. Instead of giving up or relying on summaries, Steve adopted a structured approach: he set a manageable goal of one play per month, accepted that confusion was part of the process, and used annotated texts and podcasts as support before watching a performance. This deliberate effort transformed his experience, allowing him to finally grasp the richness of the work and culminating in an unforgettable visit to the Globe Theater in London.\n\nThis story highlights a critical shift in how we view mental effort. In an era where artificial intelligence is marketed as a tool to eliminate cognitive strain, Newport argues that this friction is actually what makes us most alive. Thinking is a fundamentally human activity that shapes our understanding of the world and allows us to make sense of complexity. When we outsource all our thinking to chatbots to avoid discomfort, we risk creating a culture of ease that is as harmful as avoiding physical exercise. The struggle of coordinating your neurons into focused contemplation is not an inefficiency; it is the path to genuine insight and appreciation.\n\n**Try it today:** Pick a complex topic you have previously avoided or skimmed. Spend five minutes reading a primary source or a dense article on it without using AI to summarize it. Sit with the confusion and let your mind work through the difficulty.\n\n*What is one area of your life where you have been avoiding the necessary friction of deep thought?*",
+      "summary": "Cognitive struggle is not a bug to be fixed by AI, but the very mechanism that allows you to deeply understand and appreciate complex human experiences.",
+      "image": "banners/banner_card_247.png",
+      "date_published": "2026-12-29T01:00:19.233669Z"
+    },
+    {
       "id": "246",
       "url": "https://kuancheen.github.io/publish-microlearning/cards/246.html",
       "title": "Read the Whole Bible in Fifteen Minutes a Day",
